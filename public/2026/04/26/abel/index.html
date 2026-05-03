@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"lhc0707.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.27.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":true,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="不等式中和式的处理">
+<meta property="og:type" content="article">
+<meta property="og:title" content="分部求和 &amp; 排序不等式">
+<meta property="og:url" content="https://lhc0707.github.io/2026/04/26/abel/index.html">
+<meta property="og:site_name" content="lhc0707">
+<meta property="og:description" content="不等式中和式的处理">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-04-26T04:03:10.000Z">
+<meta property="article:modified_time" content="2026-04-28T08:49:12.312Z">
+<meta property="article:author" content="lhc0707">
+<meta property="article:tag" content="初等不等式">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://lhc0707.github.io/2026/04/26/abel/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://lhc0707.github.io/2026/04/26/abel/","path":"2026/04/26/abel/","title":"分部求和 & 排序不等式"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>分部求和 & 排序不等式 | lhc0707</title><meta name="robots" content="noindex">
+  
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+  
+
+  <script class="next-config" data-name="enableMath" type="application/json">true</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js","integrity":"sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI="}}</script>
+<script src="/js/third-party/math/mathjax.js" defer></script>
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<!-- hexo injector head_end start -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
+<!-- hexo injector head_end end --></head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">lhc0707</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">lhc0707 的博客</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#abel-%E5%8F%98%E6%8D%A2%E5%88%86%E5%B8%83%E6%B1%82%E5%92%8C%E5%85%AC%E5%BC%8F"><span class="nav-number">1.</span> <span class="nav-text">Abel 变换（分布求和公式）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#abel-%E4%B8%8D%E7%AD%89%E5%BC%8F"><span class="nav-number">2.</span> <span class="nav-text">Abel 不等式</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%8E%92%E5%BA%8F%E4%B8%8D%E7%AD%89%E5%BC%8F"><span class="nav-number">3.</span> <span class="nav-text">排序不等式</span></a></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="lhc0707"
+      src="/images/lhc.png">
+  <p class="site-author-name" itemprop="name">lhc0707</p>
+  <div class="site-description" itemprop="description">每一个不曾起舞的日子，都是对生命的辜负</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">1</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">3</span>
+        <span class="site-state-item-name">分类</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">2</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/lhc0707" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;lhc0707" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="mailto:lotus_grass@outlook.com" title="E-Mail → mailto:lotus_grass@outlook.com" rel="noopener me" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+        <div class="back-to-top animated" role="button" aria-label="返回顶部">
+          <i class="fa fa-arrow-up"></i>
+          <span>0%</span>
+        </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://lhc0707.github.io/2026/04/26/abel/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/lhc.png">
+      <meta itemprop="name" content="lhc0707">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="lhc0707">
+      <meta itemprop="description" content="每一个不曾起舞的日子，都是对生命的辜负">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="分部求和 &amp; 排序不等式 | lhc0707">
+      <meta itemprop="description" content="不等式中和式的处理">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          分部求和 & 排序不等式
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-04-26 12:03:10" itemprop="dateCreated datePublished" datetime="2026-04-26T12:03:10+08:00">2026-04-26</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-04-28 16:49:12" itemprop="dateModified" datetime="2026-04-28T16:49:12+08:00">2026-04-28</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E6%95%B0%E5%AD%A6/" itemprop="url" rel="index"><span itemprop="name">数学</span></a>
+        </span>
+          ，
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/" itemprop="url" rel="index"><span itemprop="name">数学竞赛</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+            <div class="post-description">不等式中和式的处理</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><h3 id="abel-变换分布求和公式">Abel 变换（分布求和公式）</h3>
+<p><span
+class="math display">$$\sum_{i=1}^na_ib_i=\sum_{i=1}^{n-1}S_i(b_k-b_{k+1})+S_nb_n$$</span></p>
+<p>其中 <span class="math inline">$S_i=\sum_{k=1}^ia_k$</span>。如果记
+<span
+class="math inline"><em>Δ</em><em>S</em><sub><em>k</em></sub> = <em>S</em><sub><em>k</em></sub> − <em>S</em><sub><em>k</em> − 1</sub></span>，<span
+class="math inline"><em>Δ</em><em>b</em><sub><em>k</em></sub> = <em>b</em><sub><em>k</em> + 1</sub> − <em>b</em><sub><em>k</em></sub></span>，那么上述公式可以写成</p>
+<p><span class="math display">$$\sum_{k=1}b_k\Delta
+S_k=S_nb_n-\sum_{k=1}^nS_k\Delta b_k$$</span></p>
+<p>这与分部积分公式相近，成为分部求和公式。</p>
+<hr />
+<h3 id="abel-不等式">Abel 不等式</h3>
+<p>设 <span
+class="math inline"><em>a</em><sub>1</sub>, …, <em>a</em><sub><em>n</em></sub>, <em>b</em><sub>1</sub>, …, <em>b</em><sub><em>n</em></sub> ∈ ℝ</span>，且
+<span
+class="math inline"><em>b</em><sub>1</sub> ≥ <em>b</em><sub>2</sub> ≥ … ≥ <em>b</em><sub><em>n</em></sub> ≥ 0</span>，记
+<span
+class="math inline">$S_k=\sum_{i=1}^na_i,k=1,2,\dots,n$</span>，且</p>
+<p><span
+class="math display">$$M=\max_{i=1}^n\{S_i\},m=\min_{i=1}^n\{S_i\}$$</span></p>
+<p>证明 Abel 不等式</p>
+<p><span class="math display">$$mb_1\leq \sum_{k=1}^na_kb_k\leq
+Mb_1$$</span></p>
+<p><span class="math inline">proof.</span></p>
+<p><span
+class="math display">$$\sum_{k=1}^na_ib_i=\sum_{k=1}^nS_k(b_k-b_{k-1})\$$</span></p>
+<p><span
+class="math display"><em>m</em> ≤ <em>S</em><sub><em>k</em></sub> ≤ <em>M</em></span></p>
+<p><span class="math inline">Q.E.D.</span></p>
+<hr />
+<p>例题：设 <span
+class="math inline"><em>a</em><sub>1</sub>, …, <em>a</em><sub><em>n</em></sub> &gt; 0, <em>b</em><sub>1</sub> ≥ <em>b</em><sub>2</sub> ≥ … ≥ <em>b</em><sub><em>n</em></sub> &gt; 0</span>，且
+<span
+class="math inline"><em>a</em><sub>1</sub><em>a</em><sub>2</sub>…<em>a</em><sub><em>k</em></sub> ≥ <em>b</em><sub>1</sub><em>b</em><sub>2</sub>…<em>b</em><sub><em>k</em></sub></span>
+对 <span class="math inline"><em>k</em> = 1, 2, …, <em>n</em></span>
+都成立，证明：</p>
+<p><span
+class="math display">∑<em>a</em><sub><em>i</em></sub> ≥ <em>s</em><em>u</em><em>m</em><em>b</em><sub><em>i</em></sub></span></p>
+<p><span class="math inline">proof.</span></p>
+<p><span class="math display">$$\sum^k\frac{a_i}{b_i}\geq
+k\sqrt[k]{\prod^k \frac{a_i}{b_i}}\geq k$$</span></p>
+<p><span class="math display">$$\sum^k (\frac{a_i}{b_i}-1)\geq
+0$$</span></p>
+<p><span class="math display">$$\sum
+b_i(\frac{a_i}{b_i}-1)=\sum_k\sum_{i=1}^k(\frac{a_i}{b_i}-1)(b_k-b_{k+1})\geq
+0$$</span></p>
+<hr />
+<p><strong>钟开莱不等式</strong>：设 <span
+class="math inline"><em>a</em><sub>1</sub> ≥ <em>a</em><sub>2</sub> ≥ … ≥ <em>a</em><sub><em>n</em></sub> &gt; 0</span>
+且 <span class="math inline">$\sum_{i=1}^ka_i\leq
+\sum_{i=1}^kb_i$</span>，证明</p>
+<ol type="1">
+<li><p><span
+class="math display">∑<em>a</em><sub><em>i</em></sub><sup>2</sup> ≤ ∑<em>b</em><sub><em>i</em></sub><sup>2</sup></span></p></li>
+<li><p><span
+class="math display">∑<em>a</em><sub><em>i</em></sub><sup>3</sup> ≤ ∑<em>a</em><sub><em>i</em></sub><em>b</em><sub><em>i</em></sub><sup>2</sup></span></p></li>
+</ol>
+<p><span class="math inline">proof.</span></p>
+<p>设 <span class="math inline">$A_k=\sum_{i=1}^ka_i$</span>，<span
+class="math inline">$B_k=\sum_{i=1}^kb_i$</span>，则</p>
+<p><span
+class="math display">∑<em>a</em><sub><em>i</em></sub><sup>2</sup> = ∑<em>A</em><sub><em>k</em></sub>(<em>a</em><sub><em>k</em></sub> − <em>a</em><sub><em>k</em> + 1</sub>) ≤ ∑<em>B</em><sub><em>k</em></sub>(<em>a</em><sub><em>k</em></sub> − <em>a</em><sub><em>k</em> + 1</sub>) = ∑<em>a</em><sub><em>i</em></sub><em>b</em><sub><em>i</em></sub></span></p>
+<p>再由柯西不等式，<span class="math inline">$\sum a_i^2\geq
+\dfrac{(\sum a_ib_i)^2}{\sum b_i^2}$</span>，得 <span
+class="math inline">∑<em>a</em><sub><em>i</em></sub><em>b</em><sub><em>i</em></sub> ≤ ∑<em>b</em><sub><em>i</em></sub><sup>2</sup></span></p>
+<p>故 <span
+class="math display">∑<em>a</em><sub><em>i</em></sub><sup>2</sup> ≤ ∑<em>b</em><sub><em>i</em></sub><sup>2</sup></span></p>
+<p>对第二问，有</p>
+<p><span
+class="math display">∑<em>a</em><sub><em>i</em></sub><sup>3</sup> = ∑<em>A</em><sub><em>k</em></sub>(<em>a</em><sub><em>k</em></sub><sup>2</sup> − <em>a</em><sub><em>k</em> + 1</sub><sup>2</sup>) ≤ ∑<em>B</em><sub><em>k</em></sub>(<em>a</em><sub><em>k</em></sub><sup>2</sup> − <em>a</em><sub><em>k</em> + 1</sub><sup>2</sup>) = ∑<em>a</em><sub><em>i</em></sub><sup>2</sup><em>b</em><sub><em>i</em></sub></span></p>
+<p>由 Cauchy，<span class="math inline">$\sum a_i^3\geq \dfrac{(\sum
+a_i^2b_i)^2}{\sum b_i^2a_i}$</span>，有 <span
+class="math inline">∑<em>a</em><sub><em>i</em></sub><sup>2</sup><em>b</em><sub><em>i</em></sub> ≤ ∑<em>b</em><sub><em>i</em></sub><sup>2</sup><em>a</em><sub><em>i</em></sub></span>，故</p>
+<p><span
+class="math display">∑<em>a</em><sub><em>i</em></sub><sup>3</sup> ≤ ∑<em>b</em><sub><em>i</em></sub><sup>2</sup><em>a</em><sub><em>i</em></sub></span></p>
+<hr />
+<p>例题：<span class="math inline"><em>n</em> ≥ 2</span>，<span
+class="math inline"><em>x</em><sub>1</sub> + … + <em>x</em><sub><em>n</em></sub> = 0</span>，<span
+class="math inline">|<em>x</em><sub>1</sub>| + |<em>x</em><sub>2</sub>| + … + |<em>x</em><sub><em>n</em></sub>| = 1</span>，求证</p>
+<p><span class="math display">$$|x_1+\frac{x_2}{2}+\frac{x_3}{3}+\dots
++\frac{x_n}{n}|\leq \frac{1}{2}-\frac{1}{2n}$$</span></p>
+<p><span class="math inline">proof.</span></p>
+<p>我们发现假设左边绝对值里面的东西是正的，那么肯定是负的数越小越往后放左边的值更大，反之取个绝对值也是一样的。这告诉我们什么？</p>
+<p>设 <span
+class="math inline"><em>S</em><sub><em>k</em></sub> = <em>x</em><sub>1</sub> + <em>x</em><sub>2</sub> + … + <em>x</em><sub><em>k</em></sub></span>，我们来证</p>
+<p><span
+class="math display">$$|S_k|=|x_1+x_2+\dots+x_k|=|x_{k+1}+\dots+x_n|
+\\=\frac{1}{2}(|x_1+x_2+\dots+x_k|+|x_{k+1}+\dots+x_n|)
+\\\leq \frac{1}{2}(|x_1|+|x_2|+\dots+|x_n|)=\frac{1}{2}
+$$</span></p>
+<p>由 abel 变换，</p>
+<p><span
+class="math display">$$LHS=|\sum_{k=1}^{n-1}S_k(\frac{1}{k}-\frac{1}{k+1})+S_n\cdot
+\frac{1}{n}|\leq \sum_{k=1}^{n-1}|S_k|(\frac{1}{k}-\frac{1}{k+1})\leq
+\frac{1}{2}-\frac{1}{2n}$$</span></p>
+<hr />
+<p>例题：<span
+class="math inline"><em>a</em><sub><em>i</em></sub> &gt; 0</span>，<span
+class="math inline"><em>i</em> = 1, 2, …, <em>n</em></span>，<span
+class="math inline">$\sum_{i=1}^ka_i\leq k$</span>，求证</p>
+<p><span class="math display">$$\sum_{i=1}^n \frac{a_i}{i}\leq
+1+\frac{1}{2}+\dots+\frac{1}{n}$$</span></p>
+<p><span class="math inline">proof.</span></p>
+<p><span
+class="math display">$$(a_1-1)+\frac{1}{2}(a_2-1)+\dots+\frac{1}{n}(a_n-1)\leq
+0$$</span></p>
+<p>由 abel 变换，</p>
+<p><span class="math display">$$LHS\leq
+\sum_{k=1}^{n-1}(\sum_{i=1}^ka_i-k)(\frac{1}{k}-\frac{1}{k-1})+(\sum_{i=1}^na_i-n)\cdot\frac{1}{n}\leq
+0$$</span></p>
+<hr />
+<p>例题：<span
+class="math inline"><em>a</em><sub><em>i</em></sub> &gt; 0</span>，<span
+class="math inline"><em>i</em> = 1, 2, …, <em>n</em></span>，<span
+class="math inline"><em>a</em><sub><em>i</em> + <em>j</em></sub> ≤ <em>a</em><sub><em>i</em></sub> + <em>a</em><sub><em>j</em></sub></span>，求证</p>
+<p><span
+class="math display">$$a_1+\frac{a_2}{2}+\dots+\frac{a_n}{n}\geq
+a_n$$</span></p>
+<p><span class="math inline">proof.</span></p>
+<p>考虑数学归纳法，如果</p>
+<p><span
+class="math display">$$a_1+\frac{a_2}{2}+\dots+\frac{a_{n-1}}{n-1}\geq
+a_{n-1}$$</span></p>
+<p>那么</p>
+<p><span
+class="math display">$$a_1+\frac{a_2}{2}+\dots+\frac{a_n}{n}\geq
+a_n$$</span></p>
+<p>就等价于</p>
+<p><span
+class="math display"><em>n</em><em>a</em><sub><em>n</em> − 1</sub> ≥ (<em>n</em> − 1)<em>a</em><sub><em>n</em></sub></span></p>
+<p>哎不对怎么放过了。考虑换第二类数学归纳法。</p>
+<p><span
+class="math display"><em>a</em><sub>1</sub> ≥ <em>a</em><sub>1</sub></span></p>
+<p><span class="math display">$$a_1+\frac{a_2}{2}\geq a_2$$</span></p>
+<p><span class="math display">$$a_1+\frac{a_2}{2}+\frac{a_3}{3}\geq
+a_3$$</span></p>
+<p><span class="math display">…</span></p>
+<p><span
+class="math display">$$a_1+\frac{a_2}{2}+\frac{a_3}{3}\dotsb+\frac{a_{n-1}}{n-1}\geq
+a_{n-1}$$</span></p>
+<p>上面的式子相加，有</p>
+<p><span
+class="math display">$$(n-1)a_1+(\frac{n}{2}-1)a_2+(\frac{n}{3}-1)a_3+\dots+(\frac{n}{n-1}-1)a_{n-1}\geq
+a_1+\dotsb+a_n
+\\ \iff n(a_1+\frac{a_2}{2}+\frac{a_3}{3}+\dots+\frac{a_{n-1}}{n-1})\geq
+2(a_1+\dotsb+a_{n-1})
+\\ \iff n(a_1+\frac{a_2}{2}+\frac{a_3}{3}+\dotsb+\frac{a_n}{n})\geq
+2(a_1+\dotsb+a_{n-1})+a_n
+$$</span></p>
+<p>要证明</p>
+<p><span
+class="math display">$$(n-1)(a_1+\frac{a_2}{2}+\dots+\frac{a_n}{n})\geq
+2(a_1+\dots+a_n)
+\\=(a_1+a_{n-1})+(a_2+a_{n-2})+\dotsb+(a_{n-1}+a_1)\geq
+(n-1)a_n$$</span></p>
+<p>所以</p>
+<p><span
+class="math display">$$a_1+\dots+\frac{1}{n-1}a_{n-1}+\frac{1}{n}a_n\geq
+\frac{n-1}{n}a_n+\frac{1}{n}a_n=a_n$$</span></p>
+<p><span class="math display">▫</span></p>
+<h3 id="排序不等式">排序不等式</h3>
+<p><span
+class="math display"><em>a</em><sub>1</sub> ≤ <em>a</em><sub>2</sub> ≤ … ≤ <em>a</em><sub><em>n</em></sub></span></p>
+<p><span
+class="math display"><em>b</em><sub>1</sub> ≤ <em>b</em><sub>2</sub> ≤ … ≤ <em>b</em><sub><em>n</em></sub></span></p>
+<p><span
+class="math inline"><em>i</em><sub>1</sub>, <em>i</em><sub>2</sub>, …, <em>i</em><sub><em>n</em></sub></span>
+是 <span class="math inline">1, 2, …, <em>n</em></span>
+的一个排列，求证</p>
+<p><span
+class="math display"><em>a</em><sub>1</sub><em>b</em><sub>1</sub> + <em>a</em><sub>2</sub><em>b</em><sub>2</sub> + … + <em>a</em><sub><em>n</em></sub><em>b</em><sub><em>n</em></sub> ≥ <em>a</em><sub><em>i</em><sub>1</sub></sub><em>b</em><sub><em>i</em><sub>1</sub></sub> + … + <em>a</em><sub><em>i</em><sub><em>n</em></sub></sub><em>b</em><sub><em>i</em><sub><em>n</em></sub></sub></span></p>
+<p><span class="math inline">proof.</span></p>
+<p><span
+class="math display"><em>a</em><sub>1</sub>(<em>b</em><sub>1</sub> − <em>b</em><sub><em>i</em><sub>1</sub></sub>) + … + <em>a</em><sub><em>n</em></sub>(<em>b</em><sub><em>n</em></sub> − <em>b</em><em>i</em><sub><em>n</em></sub>) ≥ 0</span></p>
+<p><span
+class="math display">$$\sum_{k=1}^n(\sum_{j=1}^k(b_j-b{i_j}))(a_k-a_{k+1})\geq
+0$$</span></p>
+<p><span
+class="math display">$$\sum_{k=1}^n(\sum_{j=1}^kb_j-\sum_{j=1}^kb_{i_j})(a_k-a_{k+1})\geq
+0$$</span></p>
+<p><span class="math inline">Q.E.D</span></p>
+<hr />
+<!-- flag of hidden posts -->
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/%E5%88%9D%E7%AD%89%E4%B8%8D%E7%AD%89%E5%BC%8F/" rel="tag"># 初等不等式</a>
+          </div>
+
+        
+
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">lhc0707</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="reading-progress-bar"></div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>
