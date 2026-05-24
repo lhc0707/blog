@@ -218,3 +218,19 @@ $f$ 是多项式，$\text{deg} f=2024$，且 $f(x^2)=f(x)f(x+2)$，求 $f(x)$。
 观察到 $\text{deg} f=1$ 时 $f(x)=x-1$，$\text{deg}f = 2$ 时 $f(x)=(x-1)^2$，猜测 $f(x)=(x-1)^{2024}$
 
 设 $z\in \mathbb{C}$ 使 $f(z)=0$，则 $z^2,z^4,\dots$ 全是 $f(z)=0$ 的根，与 $f(z)$ 次数有限矛盾，故 $|z|=1$，同理，用 $z+2$ 代替 $z$ 可以得到 $|z+2|=1$，所以 $z=1$ 为 $f(z)=0$ 的唯一根，所以 $f(z)=(z-1)^{2024}$。
+
+### 告诉你柯西是干啥的
+
+$|\bm{a}|=|\bm{a}+2\bm{b}|=2$，求 $|2\bm{a}+\bm{b}|+|\bm{b}|$ 的最大值。
+
+设 $\bm{c}=\bm{a}+2\bm{b}$，则 $\bm{b}=\frac{1}{2}(\bm{c}-\bm{a})$，有
+
+$$\frac{1}{2}|3\bm{a}+\bm{c}|+\frac{1}{2}|\bm{c}-\bm{a}|\leq \sqrt{2\big((\frac{3}{2}\bm{a}+\frac{1}{2}\bm{c})^2+(\frac{1}{2}\bm{c}-\frac{1}{2}\bm{a})^2\big)}$$
+
+你发现凑出来的东西你不喜欢，但既然你都用柯西了，那不妨凑个系数。
+
+$$
+\text{2 倍原式}=\sqrt{3}|\sqrt{3}\bm{a}+\frac{\sqrt{3}}{3}\bm{c}|+|\bm{c}-\bm{a}|
+\\ \leq \sqrt{(3+1)\bigg((\sqrt{3}\bm{a}+\frac{\sqrt{3}}{3}\bm{c})^2+(\bm{c}-\bm{a})^2\bigg)}
+\\ =\sqrt{4(4\bm{a}^2+\frac{4}{3}\bm{c}^2)}=\frac{8\sqrt{3}}{3}
+$$
