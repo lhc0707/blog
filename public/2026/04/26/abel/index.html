@@ -28,7 +28,7 @@
 <meta property="og:description" content="不等式中和式的处理">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-04-26T04:03:10.000Z">
-<meta property="article:modified_time" content="2026-04-28T08:49:12.312Z">
+<meta property="article:modified_time" content="2026-05-25T14:18:07.619Z">
 <meta property="article:author" content="lhc0707">
 <meta property="article:tag" content="初等不等式">
 <meta name="twitter:card" content="summary">
@@ -268,7 +268,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-04-28 16:49:12" itemprop="dateModified" datetime="2026-04-28T16:49:12+08:00">2026-04-28</time>
+      <time title="修改时间：2026-05-25 22:18:07" itemprop="dateModified" datetime="2026-05-25T22:18:07+08:00">2026-05-25</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -476,6 +476,34 @@ class="math display">$$\sum_{k=1}^n(\sum_{j=1}^kb_j-\sum_{j=1}^kb_{i_j})(a_k-a_{
 0$$</span></p>
 <p><span class="math inline">Q.E.D</span></p>
 <hr />
+<p>设 <span
+class="math inline"><em>a</em>, <em>b</em>, <em>c</em>, <em>d</em> &gt; 0</span>，<span
+class="math inline"><em>a</em><em>b</em> + <em>b</em><em>c</em> + <em>c</em><em>d</em> + <em>d</em><em>a</em> = 1</span>，求证</p>
+<p><span class="math display">$$\sum_{\text{cyc}}\frac{a^3}{b+c+d}\geq
+\frac{1}{3}$$</span></p>
+<p><span class="math inline">proof.</span></p>
+<p>对于分式形式我们能干什么？</p>
+<p>权方和不等式。</p>
+<p><span
+class="math display">$$\sum_{\text{cyc}}\frac{a^4}{ab+ac+ad}\geq
+\dfrac{(a^2+b^2+c^2+d^2)^2}{2(ab+ac+ad+bc+bd+cd)}$$</span></p>
+<p>我们想证</p>
+<p><span
+class="math display">3(<em>a</em><sup>2</sup> + <em>b</em><sup>2</sup> + <em>c</em><sup>2</sup> + <em>d</em><sup>2</sup>)<sup>2</sup> ≥ 2(<em>a</em><em>b</em> + <em>a</em><em>c</em> + <em>a</em><em>d</em> + <em>b</em><em>c</em> + <em>b</em><em>d</em> + <em>c</em><em>d</em>)</span></p>
+<p>你发现</p>
+<p><span
+class="math display"><em>a</em><sup>2</sup> + <em>b</em><sup>2</sup> + <em>c</em><sup>2</sup> + <em>d</em><sup>2</sup> + 2(<em>a</em><em>b</em> + <em>a</em><em>c</em> + <em>a</em><em>d</em> + <em>b</em><em>c</em> + <em>b</em><em>d</em> + <em>c</em><em>d</em>) = (<em>a</em> + <em>b</em> + <em>c</em> + <em>d</em>)<sup>2</sup> ≤ 4(<em>a</em><sup>2</sup> + <em>b</em><sup>2</sup> + <em>c</em><sup>2</sup> + <em>d</em><sup>2</sup>)</span></p>
+<p>所以</p>
+<p><span
+class="math display">$$\dfrac{(a^2+b^2+c^2+d^2)^2}{2(ab+ac+ad+bc+bd+cd)}\geq
+\dfrac{a^2+b^2+c^2+d^2}{3}\geq
+\dfrac{ab+bc+cd+da}{3}=\dfrac{1}{3}$$</span></p>
+<p>就完事了。</p>
+<p>如果你采用最原始的排序不等式方法，不妨设 <span
+class="math inline"><em>a</em> ≥ <em>b</em> ≥ <em>c</em> ≥ <em>d</em></span>，然后某不爱写解析的李老师发现了问题。你发现这样钦定顺序会导致一些
+<span
+class="math inline"><em>a</em>, <em>b</em>, <em>c</em>, <em>d</em></span>
+的顺序被扔掉，如果你把这些顺序都设出来那么你就不能用排序不等式方法了。不合理的本质在于条件是轮换的而非对称的。</p>
 <!-- flag of hidden posts -->
     </div>
 
