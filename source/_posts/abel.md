@@ -188,3 +188,30 @@ $\text{Q.E.D}$
 
 ---
 
+设 $a,b,c,d>0$，$ab+bc+cd+da=1$，求证
+
+$$\sum_{\text{cyc}}\frac{a^3}{b+c+d}\geq \frac{1}{3}$$
+
+$\text{proof.}$
+
+对于分式形式我们能干什么？
+
+权方和不等式。
+
+$$\sum_{\text{cyc}}\frac{a^4}{ab+ac+ad}\geq \dfrac{(a^2+b^2+c^2+d^2)^2}{2(ab+ac+ad+bc+bd+cd)}$$
+
+我们想证
+
+$$3(a^2+b^2+c^2+d^2)^2\geq 2(ab+ac+ad+bc+bd+cd)$$
+
+你发现
+
+$$a^2+b^2+c^2+d^2+2(ab+ac+ad+bc+bd+cd)=(a+b+c+d)^2\leq 4(a^2+b^2+c^2+d^2)$$
+
+所以
+
+$$\dfrac{(a^2+b^2+c^2+d^2)^2}{2(ab+ac+ad+bc+bd+cd)}\geq \dfrac{a^2+b^2+c^2+d^2}{3}\geq \dfrac{ab+bc+cd+da}{3}=\dfrac{1}{3}$$
+
+就完事了。
+
+如果你采用最原始的排序不等式方法，不妨设 $a\geq b\geq c\geq d$，然后某不爱写解析的李老师发现了问题。你发现这样钦定顺序会导致一些 $a,b,c,d$ 的顺序被扔掉，如果你把这些顺序都设出来那么你就不能用排序不等式方法了。不合理的本质在于条件是轮换的而非对称的。
